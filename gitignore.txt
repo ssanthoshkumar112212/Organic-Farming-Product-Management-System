@@ -1,0 +1,10 @@
+**/target/
+**/node_modules/
+**/dist/
+**/out/
+**/.idea/
+*.iml
+.env
+**/.env
+**/.env.local
+*.log
